@@ -34,4 +34,3 @@ This font to be used in rest of the website.
  
 <img width="1440" alt="Screenshot 2022-02-11 at 1 03 25 PM" src="https://user-images.githubusercontent.com/64653787/153553159-5572acce-55fa-4158-8322-b9d30420b456.png">
 
-Secret Key = $n$=2dp(@#o#bkbw83x_nvkvtlb8u%93bp74f3nl4udn@*=m@$
